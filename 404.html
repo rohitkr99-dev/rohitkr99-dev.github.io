@@ -9,12 +9,12 @@
     a { color: #60a5fa; }
   </style>
   <script>
-    // links from the previous version of the site live under /classic/ now
+    // links from earlier versions of the site
     (function () {
-      var p = location.pathname;
-      if (p.indexOf('/live-spool-demo/') === 0 || p.indexOf('/assets/') === 0 || p === '/live-spool-demo') {
-        location.replace('/classic' + (p === '/live-spool-demo' ? '/live-spool-demo/' : p) + location.search + location.hash);
-      }
+      var p = location.pathname, tail = location.search + location.hash;
+      if (p.indexOf('/classic/live-spool-demo') === 0) location.replace(p.slice(8) + tail);
+      else if (/^\/classic\/Resume.*\.pdf$/.test(p)) location.replace('/Resume_Rohit_Choubey.pdf');
+      else if (p === '/classic' || p.indexOf('/classic/') === 0) location.replace('/' + location.hash);
     })();
   </script>
 </head>

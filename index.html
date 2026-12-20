@@ -3,70 +3,245 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Rohit Kumar Choubey | Project Manager &amp; Business Strategy</title>
+  <title>Rohit Kumar Choubey | EPC Project Manager, Bangkok</title>
   <meta name="theme-color" content="#0a101c" />
-  <meta name="description" content="Interactive 3D desk portfolio of Rohit Kumar Choubey: 14+ years in EPC piping, project management and business strategy." />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Rohit Kumar Choubey | Project Manager &amp; Business Strategy" />
-  <meta property="og:description" content="Interactive 3D desk portfolio: 14+ years in EPC piping, project management and business strategy." />
+  <meta name="description" content="Project manager in Bangkok with 14+ years in EPC piping, project controls and business strategy. 11+ export projects worth THB 1Bn+. CV, projects and contact." />
+  <link rel="canonical" href="https://rohitchoubey.dpdns.org/" />
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Rohit Kumar Choubey | EPC Project Manager, Bangkok" />
+  <meta property="og:description" content="14+ years in EPC piping, project controls and business strategy. 11+ export projects worth THB 1Bn+." />
   <meta property="og:url" content="https://rohitchoubey.dpdns.org/" />
-  <meta property="og:image" content="https://rohitchoubey.dpdns.org/classic/assets/img/og-share.jpg" />
-  <meta name="twitter:card" content="summary_large_image" />  <link rel="icon" href="/favicon.png" />
+  <meta property="og:image" content="https://rohitchoubey.dpdns.org/og-share.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/favicon.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Rohit Kumar Choubey",
+      "url": "https://rohitchoubey.dpdns.org/",
+      "image": "https://rohitchoubey.dpdns.org/og-share.jpg",
+      "jobTitle": "Manager, Project Management & Business Strategy",
+      "worksFor": { "@type": "Organization", "name": "DEE Piping Systems (Thailand) Co., Ltd." },
+      "address": { "@type": "PostalAddress", "addressLocality": "Bangkok", "addressCountry": "TH" },
+      "knowsLanguage": ["en", "hi", "th"],
+      "knowsAbout": ["EPC project management", "Piping fabrication", "Project controls", "Business strategy", "Data analytics"],
+      "sameAs": ["https://www.linkedin.com/in/rohitkchoubey/", "https://github.com/rohitkr99-dev"]
+    }
+  }
+  </script>
   <script>
-    // apply the saved theme before first paint (night by default; day only after the visitor switches)
+    // Runs before first paint: the saved theme (night by default), and which view to show.
+    // Phones, reduced motion and browsers without WebGL start in the flat view; a saved choice wins.
+    // Without JavaScript no mode is set and the flat view shows.
     (function () {
-      var t = null;
-      try { t = localStorage.getItem('rc-theme'); } catch (e) {}
-      if (t !== 'light' && t !== 'dark') t = 'dark';
-      document.documentElement.setAttribute('data-theme', t);
+      var d = document.documentElement, theme = null, mode = null, gl = false;
+      try { theme = localStorage.getItem('rc-theme'); mode = localStorage.getItem('view-mode'); } catch (e) {}
+      try { gl = !!document.createElement('canvas').getContext('webgl2'); } catch (e) {}
+      d.setAttribute('data-theme', theme === 'light' ? 'light' : 'dark');
+      if (!gl) { mode = 'flat'; d.setAttribute('data-no-webgl', ''); }
+      else if (mode !== '3d' && mode !== 'flat') mode = matchMedia('(max-width: 820px), (prefers-reduced-motion: reduce)').matches ? 'flat' : '3d';
+      d.setAttribute('data-mode', mode);
+      if (location.hash === '#tech-projects') location.replace('#tech'); // the section's name on the previous site
     })();
   </script>
-  <script type="module" crossorigin src="/assets/index-CtKH6OV0.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-C34ei2mA.css">
-</head><body>
+  <script type="module" crossorigin src="/assets/index-DKmxj14t.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-D38DTgRc.css">
+</head>
+<body>
   <div class="room" aria-hidden="true"><div class="room-night"></div><div class="room-day"></div></div>
   <canvas id="stage" aria-hidden="true"></canvas>
 
   <header class="hud">
     <div class="brand">
       <h1>Rohit Kumar Choubey</h1>
-      <p>I'm a <span id="typed"></span><span class="cursor" aria-hidden="true">|</span></p>
+      <p class="role"><span id="typed"></span><span class="cursor" aria-hidden="true">|</span></p>
     </div>
     <div class="hud-actions">
       <button class="theme-toggle" id="theme-toggle" type="button" role="switch" aria-checked="true" aria-label="Night mode" title="Night mode: on">
         <svg class="ti-sun" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>
         <svg class="ti-moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>
         <span class="ti-knob" aria-hidden="true"></span>
-      </button>      <a class="btn ghost" id="cv" href="/Resume_Rohit_Choubey.pdf" download>Download CV</a>
+      </button>
+      <a class="btn ghost" id="cv" href="/Resume_Rohit_Choubey.pdf" download="Rohit_Kumar_Choubey_Resume.pdf">Download CV</a>
       <button class="btn ghost" id="view-toggle" type="button">Flat view</button>
     </div>
   </header>
+
+  <nav class="dock" id="dock" aria-label="Sections"><a href="#about" data-key="about">About</a><a href="#resume" data-key="resume">Resume</a><a href="#portfolio" data-key="portfolio">Portfolio</a><a href="#competencies" data-key="competencies">Competencies</a><a href="#tech" data-key="tech">Tech projects</a><a href="#contact" data-key="contact">Contact</a><a href="#games" data-key="games">Games</a></nav>
+
+  <p class="hint" id="hint">Click an object on the desk, or use the menu below</p>
+  <div class="tip" id="tip" hidden></div>
+  <div class="dim" id="dim" hidden></div>
+
+  <div class="panel" id="panel" role="dialog" aria-labelledby="panel-title" tabindex="-1" hidden>
+    <button class="close" id="close" type="button" aria-label="Close panel">&times;</button>
+    <div class="panel-body" id="panel-body"></div>
+  </div>
+
+  <main class="flat" id="flat">
+  <section class="hero" aria-label="Introduction">
+    <div>
+      <p class="eyebrow">Project Manager | Business Strategy &amp; Data Analytics</p>
+      <p class="headline">I deliver EPC piping projects, from the fabrication shop to export.</p>
+      <p class="lead">Project Management &amp; Business Strategy professional with 14+ years delivering large-scale EPC, prefabricated piping, and industrial manufacturing projects across Asia-Pacific, the Americas, and Africa.</p>
+      <p class="links">
+        <a class="btn primary" href="/Resume_Rohit_Choubey.pdf" download="Rohit_Kumar_Choubey_Resume.pdf">Download CV</a>
+        <a class="btn" href="#contact">Contact me</a>
+        <a class="btn" href="https://www.linkedin.com/in/rohitkchoubey/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/rohitkr99-dev" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </div>
+    <img src="/img/portrait.webp" alt="Portrait of Rohit Kumar Choubey" width="640" height="800" />
+    <ul class="stats"><li><b>11+</b><span>international EPC piping projects</span></li><li><b>THB 1Bn+</b><span>export project value, about US$30M</span></li><li><b>8,000 MT</b><span>Tilenga Upstream Facilities, my largest program to date</span></li><li><b>THB 100 Mn</b><span>unusable inventory eliminated in 6 months</span></li></ul>
+  </section>
+  <section class="flat-section" id="about"><h2>About me</h2><div>
+  <p>Based in Thailand, I have delivered 11+ piping and export projects worth THB 1Bn+ (about US$30M), including the 8,000 MT Tilenga Upstream Facilities program. Earlier roles covered industrial manufacturing in India and a government nutrition program with Tata Trusts.</p><p>A mechanical engineering foundation, combined with ERP-driven digital transformation and data analytics, lets me connect on-the-ground execution with commercial strategy.</p>
+  <dl class="facts"><dt>Degree</dt><dd>B.Tech, Mechanical Engineering</dd><dt>Languages</dt><dd>English (fluent), Hindi (native), Thai (intermediate)</dd><dt>Based in</dt><dd>Bangkok, Thailand</dd><dt>Email</dt><dd>rohitkr99@gmail.com</dd><dt>Phone</dt><dd>+66 84-587-8078</dd><dt>Availability</dt><dd>Open to opportunities</dd></dl>
+  <h3 class="sub">Tools, and where I used them</h3>
+  <dl class="skills"><dt>ERP (MS Dynamics NAV)</dt><dd>Process design, barcode integration, document management and custom reporting at DEE</dd><dt>Power BI and Tableau</dt><dd>Delivery and inventory reporting</dd><dt>Advanced Excel</dt><dd>Project, cost and inventory reporting, plus a certificate in advanced formulas and functions</dd><dt>SQL and PostgreSQL</dt><dd>Databases behind the Customer Portal and ThaiSource Pro</dd><dt>Python and JavaScript</dt><dd>Live Spool Tracker, Welding DB Processor and the Spool Material-Matching Tool</dd><dt>Claude and AI-assisted development</dt><dd>Every tool and app in the technical projects section, with GitHub for version control</dd></dl></div></section><section class="flat-section" id="resume"><h2>Resume</h2><div>
+  <p class="lead">Progressing from Project Analyst to Manager, Project Management &amp; Business Strategy over 14+ years.</p>
+  <ol class="timeline"><li>
+        <span class="when">Sep 2018 – Present · Chachoengsao, Thailand</span>
+        <h3>Manager, Project Management &amp; Business Strategy</h3>
+        <p class="org">DEE Piping Systems (Thailand) Co., Ltd.</p>
+        <p>Leading end-to-end delivery of prefabricated piping export projects valued at ~THB 1Bn. Directed 11+ EPC/export projects across Asia-Pacific, the Americas and Africa, including the 8,000 MT Tilenga Upstream Facilities program.</p>
+        <ul class="tags"><li>EPC projects</li><li>ERP &amp; digital transformation</li><li>Team leadership</li></ul>
+      </li><li>
+        <span class="when">May 2018 – Aug 2018 · Varanasi, India</span>
+        <h3>District Project Lead, National Nutrition Mission</h3>
+        <p class="org">Tata Trusts</p>
+        <p>Point of contact between Government bodies, NGOs and consultants. Delivered 300+ man-hours of field-supervisor training under ISSNIP, and finalized the E-SHABRI project in 30 days, against a 5-month lag.</p>
+        
+      </li><li>
+        <span class="when">Aug 2012 – Apr 2018 · Faridabad, India</span>
+        <h3>Senior Engineer, Project Analyst</h3>
+        <p class="org">DEE Development Engineers Ltd.</p>
+        <p>Managed techno-commercial coordination, developed MIS dashboards, and played a key role in ERP process design, barcode integration and DMS implementation, eliminating THB 100 Mn of unusable inventory in 6 months.</p>
+        
+      </li></ol>
+  <h3 class="sub">Education</h3>
+  <ol class="timeline"><li>
+        <span class="when">2012</span>
+        <h3>B.Tech, Mechanical Engineering</h3>
+        <p class="org">BSAITM, Faridabad</p>
+        <p>Mechanical engineering foundation underpinning a career bridging fabrication realities with high-level project strategy.</p>
+        
+      </li></ol>
+  <h3 class="sub">Certificates</h3>
+  <ul class="tags"><li>Lean Six Sigma Yellow Belt (ICYB)</li><li>Certified Lean Practitioner</li><li>Excel: Advanced Formulas &amp; Functions</li><li>PowerPoint: Designing Better Slides</li><li>Building Thought Leadership on LinkedIn</li></ul>
+  <p class="links"><a class="btn primary" href="/Resume_Rohit_Choubey.pdf" download="Rohit_Kumar_Choubey_Resume.pdf">Download CV (PDF)</a></p></div></section><section class="flat-section" id="portfolio"><h2>Featured EPC projects</h2><div>
+  <p class="lead">11+ international EPC piping export projects worth THB 1Bn+ (about US$30M). The four below cover 11,555 MT of piping.</p>
+  <div class="stack"><article class="project">
+        <img src="/img/portfolio/tilenga.webp" alt="" width="800" height="450" loading="lazy" />
+        <div>
+          <span class="eyebrow">East Africa · Upstream</span>
+          <h3>Tilenga Project – Upstream Facilities</h3>
+          <p>Leading scheduling, ERP-driven material planning, and cross-functional delivery for the 8,000 MT Tilenga Upstream Facilities program, my largest to date.</p>
+          <p class="meta"><b>8,000 MT</b> · Jul '23 – Ongoing</p>
+        </div></article><article class="project">
+        <img src="/img/portfolio/fpso.webp" alt="" width="800" height="450" loading="lazy" />
+        <div>
+          <span class="eyebrow">Oil &amp; Gas · Offshore</span>
+          <h3>Bacalhau FPSO Project</h3>
+          <p>Managed piping fabrication and export documentation for offshore FPSO components, ensuring on-time, on-budget delivery for a complex international program.</p>
+          <p class="meta"><b>750 MT</b> · May '22 – Dec '22</p>
+        </div></article><article class="project">
+        <img src="/img/portfolio/pipeline.webp" alt="" width="800" height="450" loading="lazy" />
+        <div>
+          <span class="eyebrow">Energy · Pipeline</span>
+          <h3>Fifth Transmission Pipeline – Phase II</h3>
+          <p>Directed fabrication and export of large-diameter pipeline sections for a major energy transmission network, coordinating engineering, procurement and logistics.</p>
+          <p class="meta"><b>1,605 MT</b> · Jan '20 – Sep '20</p>
+        </div></article><article class="project">
+        <img src="/img/portfolio/powerplant.webp" alt="" width="800" height="450" loading="lazy" />
+        <div>
+          <span class="eyebrow">Power · Infrastructure</span>
+          <h3>Tanjung Jati (Unit 5 &amp; 6)</h3>
+          <p>Delivered mechanical piping fabrication for a large-scale power generation facility, managing schedule, cost and quality across the full project lifecycle.</p>
+          <p class="meta"><b>1,200 MT</b> · Mar '19 – Dec '19</p>
+        </div></article></div>
+  <p class="more"><b>Also delivered:</b> IRPC CHP III · Saha Cogen · Arroyo Seco · Dangote · Manzanillo · Bundled Phase 3 Wellhead Platforms · Fifth Transmission Pipeline Phase III</p></div></section><section class="flat-section" id="competencies"><h2>Core competencies</h2><div>
+  <p class="lead">Areas of expertise built over 14+ years of EPC piping, industrial manufacturing, and business strategy delivery.</p>
+  <div class="grid"><article class="card"><h3>Planning, Scheduling &amp; Controls</h3><p>L1/L2 schedules, earned value management, and milestone tracking across multi-million-dollar programs.</p></article><article class="card"><h3>Commercial &amp; Contract Management</h3><p>Budgeting, cost optimization, and vendor/contractor contract negotiation.</p></article><article class="card"><h3>Quantity Surveying</h3><p>BOQ, BOM and MTO reconciliation through to final accounts.</p></article><article class="card"><h3>ERP &amp; Digital Transformation</h3><p>MS Dynamics NAV, barcode integration, and online document management systems.</p></article><article class="card"><h3>Data Analytics &amp; BI</h3><p>Power BI, Tableau, and advanced Excel for delivery and inventory reporting.</p></article><article class="card"><h3>Procurement &amp; Supply Chain</h3><p>Vendor negotiation, supply coordination, and international export documentation.</p></article><article class="card"><h3>Stakeholder &amp; Team Leadership</h3><p>Client, consultant and cross-functional team alignment; coaching and mentoring engineers and contractors.</p></article><article class="card"><h3>Risk Management</h3><p>Process improvement, scope-change control, and contingency planning.</p></article></div></div></section><section class="flat-section" id="tech"><h2>Technical projects</h2><div>
+  <p class="lead">Tools and apps I designed and built end to end with AI-assisted development. The first four come straight from problems I meet in fabrication and project control.</p>
+  <div class="stack"><article class="project featured">
+        <img src="/img/tech/live-spool-status.webp" alt="Live Spool Tracker dashboard with key figures and charts, on sample data" width="900" height="506" loading="lazy" />
+        <div>
+          <span class="eyebrow">Production system · demo on sample data</span>
+          <h3>Live Spool Tracker</h3>
+          <p>A production-intelligence system for a pipe-spool fabrication shop. Reads fabrication and planning Excel files, merges them into one master spool record, applies the shop's business rules, and publishes live dashboards for every department.</p>
+          <ul class="tags"><li>Python</li><li>pandas</li><li>JavaScript</li><li>Chart.js</li></ul>
+          <p class="links"><a class="btn" href="/live-spool-demo/" target="_blank" rel="noopener">View the demo</a></p>
+        </div></article><article class="project featured">
+        <img src="/img/tech/change-order-tracker.webp" alt="Change Order Tracker one-page project status report, on sample data" width="900" height="506" loading="lazy" />
+        <div>
+          <span class="eyebrow">Live</span>
+          <h3>Change Order Tracker</h3>
+          <p>Offline-first PWA for logging change orders and RAID items on site, then generating a one-page project status report.</p>
+          <ul class="tags"><li>JavaScript</li><li>PWA</li><li>IndexedDB</li></ul>
+          <p class="links"><a class="btn" href="https://rohitchoubey.dpdns.org/change-order-tracker/" target="_blank" rel="noopener">Live demo</a><a class="btn" href="https://github.com/rohitkr99-dev/change-order-tracker" target="_blank" rel="noopener">GitHub</a></p>
+        </div></article><article class="project featured">
+        <img src="/img/tech/material-matching.webp" alt="Material-matching results table for the built-in demo data" width="900" height="506" loading="lazy" />
+        <div>
+          <span class="eyebrow">Live</span>
+          <h3>Spool Material-Matching Tool</h3>
+          <p>Automates BOM-to-stock matching across multi-project piping spools, with priority-, weight- and diameter-based allocation.</p>
+          <ul class="tags"><li>JavaScript</li></ul>
+          <p class="links"><a class="btn" href="https://rohitchoubey.dpdns.org/material-matching/" target="_blank" rel="noopener">Live demo</a><a class="btn" href="https://github.com/rohitkr99-dev/material-matching" target="_blank" rel="noopener">GitHub</a></p>
+        </div></article><article class="project featured">
+        <img src="/img/tech/tenderiq.webp" alt="TenderIQ home page" width="900" height="506" loading="lazy" />
+        <div>
+          <span class="eyebrow">Live</span>
+          <h3>TenderIQ</h3>
+          <p>AI tender and BOQ analysis platform: upload a PDF tender or an Excel BOQ and get a structured analysis.</p>
+          <ul class="tags"><li>TypeScript</li><li>Next.js</li><li>Express</li><li>OpenAI</li></ul>
+          <p class="links"><a class="btn" href="https://tender-iq-seven.vercel.app" target="_blank" rel="noopener">Live demo</a><a class="btn" href="https://github.com/rohitkr99-dev/TenderIQ" target="_blank" rel="noopener">GitHub</a></p>
+        </div></article></div>
+  <details class="more-tech">
+    <summary>9 more projects</summary>
+    <ul><li><h3>Customer Project Progress Portal</h3><span class="eyebrow">Private · client work</span><p>Multi-customer portal showing each customer only their own project progress, with role-based access and validated Excel publishing.</p>
+        </li><li><h3>Welding DB Processor</h3><span class="eyebrow">Private data</span><p>Processes welding-database exports against a pipe ID and base-weight master and calculates weights.</p>
+        </li><li><h3>Payroll Automation</h3><span class="eyebrow">Tool</span><p>Streamlit app that turns a raw attendance workbook into a formatted payroll Excel report.</p>
+        <p class="links"><a class="btn" href="https://github.com/rohitkr99-dev/payroll-automation" target="_blank" rel="noopener">GitHub</a></p></li><li><h3>PDF-to-Text OCR App</h3><span class="eyebrow">Live</span><p>Browser-based OCR utility that converts scanned PDFs to editable text, fully client-side.</p>
+        <p class="links"><a class="btn" href="https://rohitchoubey.dpdns.org/ocr-browser-app/" target="_blank" rel="noopener">Live demo</a><a class="btn" href="https://github.com/rohitkr99-dev/ocr-browser-app" target="_blank" rel="noopener">GitHub</a></p></li><li><h3>ThaiSource Pro</h3><span class="eyebrow">Backend</span><p>Backend for a premium B2B industrial procurement marketplace for Thailand: vendors, RFQ and quotation workflows, admin moderation.</p>
+        <p class="links"><a class="btn" href="https://github.com/rohitkr99-dev/thaisource-pro" target="_blank" rel="noopener">GitHub</a></p></li><li><h3>Thai Learning App</h3><span class="eyebrow">Live · early public test</span><p>A free, browser-based platform for learning Thai: reading, listening, speaking and writing in one place, with an AI chat tutor. No sign-up, works on phone or computer.</p>
+        <p class="links"><a class="btn" href="https://thai-learning-br8.pages.dev" target="_blank" rel="noopener">Open the app</a></p></li><li><h3>Keero Maps</h3><span class="eyebrow">Live</span><p>Own online shop for printable city and country map posters, with cart, checkout and instant file delivery.</p>
+        <p class="links"><a class="btn" href="https://keeromaps.pages.dev" target="_blank" rel="noopener">Visit the shop</a></p></li><li><h3>Engineering Video Factory</h3><span class="eyebrow">Private repository</span><p>A repeatable workflow for producing engineering explainer videos: research, scripts and narration audio.</p>
+        </li><li><h3>Virtual Try-On Mirror</h3><span class="eyebrow">Prototype · local only</span><p>Browser-based live mirror that tracks your body from the webcam and overlays a garment in real time.</p>
+        </li></ul>
+  </details></div></section><section class="flat-section" id="contact"><h2>Contact</h2><div>
+  <p class="lead">Open to senior PM roles in global EPC &amp; business strategy.</p>
+  <dl class="facts">
+    <dt>Location</dt><dd>Bangkok, Thailand · Open to relocation</dd>
+    <dt>Email</dt><dd><a href="mailto:rohitkr99@gmail.com">rohitkr99@gmail.com</a></dd>
+    <dt>Phone</dt><dd><a href="tel:+66845878078">+66 84-587-8078</a></dd>
+  </dl>
+  <p class="links"><a class="btn" href="https://www.linkedin.com/in/rohitkchoubey/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/rohitkr99-dev" target="_blank" rel="noopener">GitHub</a></p>
+  <h3 class="sub">Send me a message</h3>
+  <form class="contact-form" action="https://formspree.io/f/mnpqllkw" method="post">
+    <div class="form-row">
+      <label>Your name<input type="text" name="name" autocomplete="name" required /></label>
+      <label>Your email<input type="email" name="email" autocomplete="email" required /></label>
+    </div>
+    <label>Subject<input type="text" name="subject" required /></label>
+    <label>Message<textarea name="message" rows="5" required></textarea></label>
+    <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" />
+    <button class="btn primary" type="submit">Send message</button>
+    <p class="form-status" role="status" aria-live="polite"></p>
+  </form></div></section><section class="flat-section" id="games"><h2>Games</h2><div>
+  <p>Small browser games I designed and built with AI-assisted development. They are free to play, have no ads here, and run right in the browser on a computer or a phone.</p>
+  <ul class="game-links"><li><a href="/games/wobble-cut/index.html" target="_blank" rel="noopener">Wobble Cut</a> <span>Swipe arcade · chains</span></li><li><a href="/games/mine-mapper/index.html" target="_blank" rel="noopener">Mine Mapper</a> <span>Number logic · 20 levels</span></li><li><a href="/games/liars-lane/index.html" target="_blank" rel="noopener">Liars Lane</a> <span>Logic puzzle · daily puzzle</span></li><li><a href="/games/riddle-rules/index.html" target="_blank" rel="noopener">Riddle Rules</a> <span>Deduction puzzle</span></li><li><a href="/games/lasso-logic/index.html" target="_blank" rel="noopener">Lasso Logic</a> <span>Geometry puzzle</span></li><li><a href="/games/pour-party/index.html" target="_blank" rel="noopener">Pour Party</a> <span>Colour sorting</span></li><li><a href="/games/counter-attack-fc/index.html" target="_blank" rel="noopener">Counter Attack FC</a> <span>Football skill</span></li><li><a href="/games/foxfire-run/index.html" target="_blank" rel="noopener">Foxfire Run</a> <span>Endless runner</span></li></ul></div></section></main>
 
   <p class="visitor" id="visitor">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
     Visitors: <strong id="visitor-count">&ndash;</strong>
   </p>
-
-  <p class="hint" id="hint">Click an object on the desk to explore</p>
-  <div class="tip" id="tip" hidden></div>
-
-  <nav class="dock" id="dock" aria-label="Sections"></nav>
-
-  <div class="dim" id="dim" hidden></div>
-
-  <aside class="panel" id="panel" role="dialog" aria-modal="true" aria-labelledby="panel-title" hidden>
-    <button class="close" id="close" type="button" aria-label="Close panel">&times;</button>
-    <div class="panel-body" id="panel-body"></div>
-  </aside>
-
-  <main class="flat" id="flat" hidden>
-    <iframe id="classic" title="Original website" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  </main>
-
-  <button class="btn primary back3d" id="back3d" type="button" hidden>Back to 3D</button>
 
 </body>
 </html>
